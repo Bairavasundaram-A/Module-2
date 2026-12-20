@@ -31,18 +31,18 @@ n = int(input("Enter number of rows: "))
 
 for i in range(n):
 
-   for space in range(n - i - 1):
+      for space in range(n - i - 1):
 
-       print(" ", end="")
+          print(" ", end="")
 
-   for j in range(i + 1):
+      for j in range(i + 1):
     
-       value = math.factorial(i) // (math.factorial(j) * math.factorial(i - j))
+          value = math.factorial(i) // (math.factorial(j) * math.factorial(i - j))
     
-       print(value, end=" ")
-
-   print()
-
+          print(value, end=" ")
+   
+      print()
+   
 ## Sample Output
 Enter number of rows: 5
 
